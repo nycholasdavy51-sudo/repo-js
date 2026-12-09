@@ -1,0 +1,16 @@
+.oficinas {
+display: flex;
+}
+.oficinas {
+display: flex;
+justify-content: space-around;
+}
+.oficinas {
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+min-height: 180px;
+}
+
+

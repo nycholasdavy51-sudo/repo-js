@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>página</title>
+    <link rel="stylesheet" href="C:\Users\Usuario\OneDrive\Documentos\trabalho do projeto\HTML\CSS\style.css">
+</head>
+
+<body>
+    <h1>CADASTRO DE PRODUTO</h1>
+    <p>preecha os dados abaixo para cadastrar um produto</p>
+    <form action="" method="get">
+        <fieldset>
+            <legend>DADOS DO PRODUTO</legend>
+            <div>
+                <label for=Códigodoproduto">Codigo do produto:</label><br>
+                <input type="number" id="codigo do produto" placeholder="12345678" required>
+            </div><br>
+
+            <label for="Nome do produto">Nome do produto:</label><br>
+            <input type="text" id="Nome do produto" placeholder="pao" required></div><br>
+
+            <div><br> <label for="Categoria">Categoria:</label><br>
+                <select id="categoria" name="categoria" required><br>
+                    <option value="selecione uma categoria">Selecione uma categoria</option>
+                    <option value="limpeza">Limpeza</option>
+                    <option value="padaria">Padaria</option>
+                    <option value="doces e salgados">Doce e salgados</option>
+                </select>
+
+            </div><br>
+            <label for="Descrição">Descrição:</label><br>
+            <textarea name="descricao1" id="descricao" rows="5" cols="60"></textarea>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>ESTOQUE DO PRODUTO</legend>
+            <div>
+                <label for=precodevenda">Preço de Venda (R$):</label><br>
+                <input type="number" id="precodevenda" placeholder="0,00" required>
+            </div><br>
+
+
+            <label for="quantidade">Qauntidade em Estoque:</label><br>
+            <input type="number" id="quantidade" placeholder="0" required></div><br>
+            </div>
+            <div><br>
+                <label for="Unidade de Medida">Unidade de Medida:</label><br>
+                <select id="Unidade de Medida" name="Unidade de Medida" required>
+                    <option value="unidade">Unidade</option>
+                    <option value="kg">kg</option>
+                    <option value="litros">litros</option>
+                </select>
+            </div><br>
+            <label for="data">Data de Cadastro:</label><br>
+            <input type="date" id="data" required><br><br>
+
+            <label for="situacao">Situação Do Produto:</label><br>
+            <input type="radio"><label>Ativo</label><input type="radio"><label>Inativo</label>
+            </div><br>
+        </fieldset><br>
+        <div>
+            <button type="submit">Cadastro produto</button> <button type="submit">Limpar campos</button>
+            <p>Confira os Dados antes de cadastrar</p>
+        </div>
+
+    </form>
+</body>
