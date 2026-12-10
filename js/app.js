@@ -25,3 +25,22 @@ formulario.addEventListener("submit", function (evento) {
   evento.preventDefault();
   mostrarMensagem();
 });
+
+const titulo = document.querySelector("h1");
+
+if(titulo) {
+  titulo.textContent = "título alterado pelo javaScrtipt";
+}
+
+const botao = document.querySelector("button");
+
+if(botao) {
+  botao.addEventListener("click", function () {
+    console.log("o botão foi clicado!");
+  });
+}
+const nome = document.querySelector("p");
+
+if(nome) {
+  nome.textContent ="digite seu nome completo";
+}
