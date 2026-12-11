@@ -35,6 +35,7 @@ label {
 .formulario {
   display: flex;
   gap: 8px;
+  flex-direction: column;
 }
 
 input {
